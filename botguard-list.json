@@ -3,11 +3,13 @@
   "dot_paths": [
     "claude", "codex", "config", "env", "git", "svn", "hg", "aws", "ssh", "docker",
     "vscode", "idea", "DS_Store", "npmrc", "composer",
-    "dockercfg", "dockerenv", "ftpconfig", "remote-sync", "axiom", "tugboat"
+    "dockercfg", "dockerenv", "ftpconfig", "remote-sync", "axiom", "tugboat",
+    "azure", "boto", "dbeaver", "gem", "kube", "llm", "pypirc", "s3cfg", "terraform", "git-credentials", "gitmodules", "bzr", "cargo", "streamlit", "circleci", "anthropic", "codeium", "continue", "cursor", "windsurf", "netrc"
   ],
   "json_files": [
     "auth", "credentials", "secret", "secrets", "deployment-config",
-    "google-credentials", "gcp-credentials", "gcp-key", "firebase-credentials", "firebase-admin", "service-account", "sa"
+    "google-credentials", "gcp-credentials", "gcp-key", "firebase-credentials", "firebase-admin", "service-account", "sa",
+    "accessTokens", "azureProfile", "client_secrets", "vercel"
   ],
   "probe_dirs": [
     "phpmyadmin", "_phpmyadmin", "phppgadmin", "adminer", "administrator",
@@ -15,13 +17,15 @@
     "LogonPoint", "vpns", "citrix", "CitrixAccess", "XenApp1", "XenApp2", "DesktopWeb", "zimbraAdmin",
     "sitecore", "bitrix", "pandora_console", "opennms", "webmin", "monitorix-cgi", "adfs", "virtualems",
     "iPages", "fpui", "vsapres", "sslmgr", "apache-default", "pagespeed_admin", "_profiler", "_all_dbs",
-    "typo3", "concrete5", "webalizer", "webvisu", "autodiscover", "sonicos", "sonicui", "global-protect", "dana-na", "sslvpn", "rdweb", "wsman", "webconsole", "webui", "mftp", "AHT", "sdesktop", "WebInterface", "php"
+    "typo3", "concrete5", "webalizer", "webvisu", "autodiscover", "sonicos", "sonicui", "global-protect", "dana-na", "sslvpn", "rdweb", "wsman", "webconsole", "webui", "mftp", "AHT", "sdesktop", "WebInterface", "php",
+    "actuator", "_catalog", "Jenkinsfile", "phpinfo"
   ],
   "probe_exts": [
     "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc"
   ],
   "user_agents": [
     "Bytespider", "PetalBot", "MJ12bot", "DotBot", "BLEXBot", "DataForSeoBot", "serpstatbot",
-    "zgrab", "masscan", "Nuclei", "sqlmap", "nikto", "WPScan"
+    "zgrab", "masscan", "Nuclei", "sqlmap", "nikto", "WPScan",
+    "DogDayAfternoon"
   ]
 }
