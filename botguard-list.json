@@ -21,7 +21,7 @@
     "actuator", "_catalog", "Jenkinsfile", "phpinfo"
   ],
   "probe_exts": [
-    "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc"
+    "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc", "exe"
   ],
   "user_agents": [
     "Bytespider", "PetalBot", "MJ12bot", "DotBot", "BLEXBot", "DataForSeoBot", "serpstatbot",
