@@ -4,12 +4,12 @@
     "claude", "codex", "config", "env", "git", "svn", "hg", "aws", "ssh", "docker",
     "vscode", "idea", "DS_Store", "npmrc", "composer",
     "dockercfg", "dockerenv", "ftpconfig", "remote-sync", "axiom", "tugboat",
-    "azure", "boto", "dbeaver", "gem", "kube", "llm", "pypirc", "s3cfg", "terraform", "git-credentials", "gitmodules", "bzr", "cargo", "streamlit", "circleci", "anthropic", "codeium", "continue", "cursor", "windsurf", "netrc", "bashrc", "bash_history", "zshrc", "build", "dockerfile", "profile"
+    "azure", "boto", "dbeaver", "gem", "kube", "llm", "pypirc", "s3cfg", "terraform", "git-credentials", "gitmodules", "bzr", "cargo", "streamlit", "circleci", "anthropic", "codeium", "continue", "cursor", "windsurf", "netrc", "bashrc", "bash_history", "zshrc", "build", "dockerfile", "profile", "viminfo", "wgetrc", "wget-hsts", "vscode-server", "wp-env"
   ],
   "json_files": [
     "auth", "credentials", "secret", "secrets", "deployment-config",
     "google-credentials", "gcp-credentials", "gcp-key", "firebase-credentials", "firebase-admin", "service-account", "sa",
-    "accessTokens", "azureProfile", "client_secrets", "vercel", "azuredeploy", "bower", "composer", "postman", "ovh-backups", "google-api-private-key", "package", "package-lock"
+    "accessTokens", "azureProfile", "client_secrets", "vercel", "azuredeploy", "bower", "composer", "postman", "ovh-backups", "google-api-private-key", "package", "package-lock", "ws-config", "installed"
   ],
   "probe_dirs": [
     "phpmyadmin", "_phpmyadmin", "phppgadmin", "adminer", "administrator",
@@ -18,10 +18,10 @@
     "sitecore", "bitrix", "pandora_console", "opennms", "webmin", "monitorix-cgi", "adfs", "virtualems",
     "iPages", "fpui", "vsapres", "sslmgr", "apache-default", "pagespeed_admin", "_profiler", "_all_dbs",
     "typo3", "concrete5", "webalizer", "webvisu", "autodiscover", "sonicos", "sonicui", "global-protect", "dana-na", "sslvpn", "rdweb", "wsman", "webconsole", "webui", "mftp", "AHT", "sdesktop", "WebInterface", "php",
-    "actuator", "_catalog", "Jenkinsfile", "phpinfo", "__clockwork", "_debugbar", "_debug_toolbar", "debug-kit", "debug", "pprof", "_darcs", "CVS", "Cakefile", "DEADJOE", "Dockerfile", "backup", "_config"
+    "actuator", "_catalog", "Jenkinsfile", "phpinfo", "__clockwork", "_debugbar", "_debug_toolbar", "debug-kit", "debug", "pprof", "_darcs", "CVS", "Cakefile", "DEADJOE", "Dockerfile", "backup", "_config", "node_modules", "vendor", "lib", "health", "Vagrantfile", "Gruntfile"
   ],
   "probe_exts": [
-    "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc", "exe", "sh", "pl", "ru", "prisma", "codekit", "codekit3", "lock", "dist"
+    "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc", "exe", "sh", "pl", "ru", "prisma", "codekit", "codekit3", "lock", "dist", "ts"
   ],
   "user_agents": [
     "Bytespider", "PetalBot", "MJ12bot", "DotBot", "BLEXBot", "DataForSeoBot", "serpstatbot",
