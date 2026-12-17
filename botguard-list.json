@@ -11,7 +11,8 @@
     "google-credentials", "gcp-credentials", "gcp-key", "firebase-credentials", "firebase-admin", "service-account", "sa",
     "accessTokens", "azureProfile", "client_secrets", "vercel", "azuredeploy", "bower", "composer", "postman", "ovh-backups", "google-api-private-key", "package", "package-lock", "ws-config", "installed",
     "service-account-key", "serviceAccountKey", "serviceaccount", "keyfile", "key", "keys", "tokens", "vault", "google-services", "firebase", "oauth-credentials", "client_secret", "adc", "application_default_credentials", "admin-sdk", "adminsdk", "database", "openapi", "api-keys", "apikeys", "aws", "env", "asset-manifest",
-    "aws-ses", "stripe_keys", "paypal_credentials", "billing-config", "braintree-config", "paypal-config", "square-config", "configuration", "sftp-config"
+    "aws-ses", "stripe_keys", "paypal_credentials", "billing-config", "braintree-config", "paypal-config", "square-config", "configuration", "sftp-config",
+    "gcloud-service-account", "gcloud", "gcp", "deploy"
   ],
   "probe_dirs": [
     "phpmyadmin", "_phpmyadmin", "phppgadmin", "adminer", "administrator",
@@ -26,7 +27,7 @@
     "_ignition", "myadmin", "php-info", "debuginfo", "_debug", "_stats", "_status", "_site", "system-diagnostics"
   ],
   "probe_exts": [
-    "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc", "exe", "sh", "pl", "ru", "prisma", "codekit", "codekit3", "lock", "dist", "ts", "disabled", "tf", "hcl", "cfm"
+    "action", "do", "zul", "xsi", "vm", "mwsl", "jspx", "jsf", "esp", "cc", "exe", "sh", "pl", "ru", "prisma", "codekit", "codekit3", "lock", "dist", "ts", "disabled", "tf", "hcl", "cfm", "cfg"
   ],
   "user_agents": [
     "Bytespider", "PetalBot", "MJ12bot", "DotBot", "BLEXBot", "DataForSeoBot", "serpstatbot",
